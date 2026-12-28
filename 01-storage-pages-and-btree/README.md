@@ -42,4 +42,6 @@ INCLUDE (status, total_amount);
 
 ---
 
-Đọc sâu hơn: [Database Internals — Dev Insider](https://www.patreon.com/collection/2115129?view=expanded&source=github) · [Khóa Database Internals (Udemy)](https://dub.sh/database-udemy)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Bài này tóm tắt cấu trúc trang 8KB và B+Tree ở mức trực quan; phần chuyên sâu đi kỹ vào page split, write amplification, fillfactor và lựa chọn khóa chính thực tế.
+> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)

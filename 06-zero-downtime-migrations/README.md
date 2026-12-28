@@ -40,4 +40,7 @@ Nếu không lấy được lock trong `2s`, migration sẽ **tự hủy an toà
 
 ---
 
-Tham khảo playbook sự cố: [Playbook 03 — DB Migration & Lock Queue](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/03-zero-downtime-migration-lock.md) · [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Quy trình trên là khung expand–contract rút gọn; bản đầy đủ đào sâu thiết kế schema tiến hóa, khóa bảng PostgreSQL, backfill theo lô và phương án rollback an toàn.
+> - **Đọc chuyên sâu:** [Production Database Design (Dev Insider · trọn bộ P1–P35)](https://www.patreon.com/collection/2489303?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Production Database Design (Udemy · xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+> - **Tài liệu liên quan trên GitHub:** [Playbook 03 — DB Migration & Lock Queue](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/03-zero-downtime-migration-lock.md)
