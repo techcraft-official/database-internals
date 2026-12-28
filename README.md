@@ -1,0 +1,45 @@
+# Database Internals (Tiếng Việt)
+
+> Hiểu rõ cách dữ liệu thực sự nằm trên đĩa, đi qua bộ nhớ đệm, bị khóa bởi giao dịch đồng thời và được Query Planner lựa chọn thực thi — lấy PostgreSQL làm ví dụ minh họa chuẩn Production.
+
+Triết lý biên tập của **TechCraft**: `Truth > Virality` · `Understanding > Memorization` · `Production > Theory`.
+
+---
+
+## Đường đi của một lệnh ghi (`INSERT` / `UPDATE`)
+
+```mermaid
+flowchart LR
+    C["Client / App"] --> E["Executor & Planner"]
+    E --> BP["Shared Buffers (RAM)"]
+    E --> WALB["WAL Buffer (RAM)"]
+    WALB -->|"fsync khi COMMIT"| WALD["WAL Segments (Disk - tuần tự)"]
+    BP -->|"Checkpoint / BgWriter"| HEAP["Heap Pages 8KB & Index (Disk - ngẫu nhiên)"]
+```
+
+Mục tiêu cốt lõi của thiết kế này là biến lệnh ghi ngẫu nhiên đắt đỏ vào Heap/Index thành lệnh ghi **tuần tự** cực nhanh vào **WAL** trước khi trả `COMMIT OK`.
+
+---
+
+## Danh mục `6` chuyên đề cốt lõi
+
+| # | Chuyên đề | Câu hỏi Production cốt lõi |
+|---:|---|---|
+| **01** | [Storage Pages & B+Tree Index](./01-storage-pages-and-btree/README.md) | Vì sao `UUIDv4` làm index phình và ghi chậm hơn `UUIDv7`? |
+| **02** | [MVCC & Autovacuum](./02-mvcc-and-autovacuum/README.md) | Đã xóa `50%` dữ liệu bảng lớn nhưng sao ổ cứng vẫn không giảm? |
+| **03** | [WAL & Checkpoints](./03-wal-and-checkpoints/README.md) | Vì sao I/O đĩa dựng đứng theo chu kỳ đều đặn dù traffic phẳng? |
+| **04** | [Isolation Levels & Locks](./04-isolation-levels-and-locks/README.md) | `READ COMMITTED` để lọt Lost Update và Write Skew như thế nào? |
+| **05** | [Query Planner & EXPLAIN](./05-query-planner-and-explain/README.md) | Tạo đủ Composite Index rồi sao PostgreSQL vẫn chạy `Seq Scan`? |
+| **06** | [Zero-Downtime Migrations](./06-zero-downtime-migrations/README.md) | Chạy `ALTER TABLE` hoặc `CREATE INDEX` thế nào để không treo API? |
+
+---
+
+## Liên kết đào sâu từ TechCraft
+
+- **Lộ trình nền tảng:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
+- **Playbook sự cố liên quan:** [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook)
+- **Series Database Internals (5 phần mở miễn phí trên Dev Insider):** [patreon.com/collection/2115129](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+- **Khóa Database Internals (Udemy, xem trước miễn phí P01 & P02):** [dub.sh/database-udemy](https://dub.sh/database-udemy)
+- **Khóa Production Database Design (Udemy, xem trước miễn phí P01 & P02):** [dub.sh/db-design-udemy](https://dub.sh/db-design-udemy)
+
+Giấy phép: [MIT](./LICENSE)
