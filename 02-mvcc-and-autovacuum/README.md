@@ -35,5 +35,5 @@ flowchart LR
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên giúp nắm nhanh nguyên lý MVCC; bản đầy đủ phân tích sâu tuple visibility, HOT update, transaction ID wraparound và tinh chỉnh autovacuum trên workload lớn.
-> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
 > - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)

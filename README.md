@@ -38,7 +38,7 @@ Mục tiêu cốt lõi của thiết kế này là biến lệnh ghi ngẫu nhi�
 
 > *6 chuyên đề trên là khung cơ chế lõi của PostgreSQL. Để đào sâu hơn vào bố cục page/tuple, HOT update, benchmark `EXPLAIN` và thực hành xử lý workload thật:*
 
-- **TechCraft Dev Insider (Patreon):** [Database Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584?view=expanded&source=github) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303?view=expanded&source=github)
+- **TechCraft Dev Insider (Patreon):** [Database Internals (mở miễn phí P01–P05)](https://dub.sh/cta-insider) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://dub.sh/cta-insider) · [Production Database Design (P1–P35)](https://dub.sh/cta-insider)
 - **Khóa học video trên Udemy:** [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook)
 

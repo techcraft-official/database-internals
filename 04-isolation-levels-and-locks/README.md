@@ -41,6 +41,6 @@ Ngay cả khi lệnh `ALTER TABLE` chỉ chạy `10ms`, nếu nó xếp hàng sa
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bảng trên hệ thống hóa các anomaly chính; bản chuyên sâu phân tích chi tiết lock mode, deadlock graph, serialization failure và mẫu xử lý cạnh tranh dữ liệu an toàn.
-> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
 > - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
 > - **Tài liệu liên quan trên GitHub:** [Production Incident Playbook 06 (Deadlock & Hot Row)](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/06-deadlock-hot-row-contention.md)
