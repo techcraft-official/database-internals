@@ -6,6 +6,9 @@ Triết lý biên tập của **TechCraft**: `Truth > Virality` · `Understandin
 
 ---
 
+> **Vì sao xóa nửa bảng mà ổ đĩa vẫn đầy?**
+> [Đọc ví dụ miễn phí](./02-mvcc-and-autovacuum/README.md) · [Học tiếp với Database Internals trên Dev Insider](https://www.patreon.com/collection/2115129)
+
 ## Đường đi của một lệnh ghi (`INSERT` / `UPDATE`)
 
 ```mermaid
@@ -39,7 +42,7 @@ Mục tiêu cốt lõi của thiết kế này là biến lệnh ghi ngẫu nhi�
 > *6 chuyên đề trên là khung cơ chế lõi của PostgreSQL. Để đào sâu hơn vào bố cục page/tuple, HOT update, benchmark `EXPLAIN` và thực hành xử lý workload thật:*
 
 - **TechCraft Dev Insider (Patreon):** [Database Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303)
-- **Khóa học video trên Udemy (đang có ưu đãi):** [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+- **Khóa học video trên Udemy:** [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook)
 
 Giấy phép: [MIT](./LICENSE)
