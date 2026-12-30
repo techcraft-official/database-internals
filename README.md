@@ -10,6 +10,8 @@ Triết lý biên tập của **TechCraft**: `Truth > Virality` · `Understandin
 > [Đọc ví dụ miễn phí](./02-mvcc-and-autovacuum/README.md) · [Học tiếp với Database Internals trên Dev Insider](https://www.patreon.com/collection/2115129)
 >
 > [Bài tập trên TechCraft Hub · Buffer pool hết chỗ khi trang chưa ghi xong](https://techcraft-official.github.io/awesome-engineering/repo/bustub/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+>
+> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
 ## Đường đi của một lệnh ghi (`INSERT` / `UPDATE`)
 

@@ -40,4 +40,4 @@ sequenceDiagram
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Đây là khung luồng ghi tuần tự WAL và checkpoint; nội dung chuyên sâu mổ xẻ full-page writes, crash recovery, checkpoint tuning và ảnh hưởng tới I/O Production.
 > - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129)
-> - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy) *(đang có ưu đãi)*
+> - **Xem giáo trình và học phí:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
