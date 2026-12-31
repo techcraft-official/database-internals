@@ -11,7 +11,7 @@ Triết lý biên tập của **TechCraft**: `Truth > Virality` · `Understandin
 >
 > [Bài tập trên TechCraft Hub · Buffer pool hết chỗ khi trang chưa ghi xong](https://techcraft-official.github.io/awesome-engineering/repo/bustub/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
-> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
+> [English · What if the buffer pool fills before writes finish?](https://techcraft-official.github.io/awesome-engineering/repo/bustub/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 ## Mẫu thực hành miễn phí · Free templates
 
