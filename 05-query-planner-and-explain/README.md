@@ -36,6 +36,6 @@ Performance và correctness gặp nhau ở **cardinality**. Một join thiếu t
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bài này dừng ở cách đọc nhanh kế hoạch thực thi; chuỗi chuyên sâu đi vào cardinality skew, join spill, chi phí thực tế từng node và quy trình tối ưu truy vấn có số đo.
-> - **Đọc chuyên sâu:** [Database Optimization (Dev Insider · mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584)
-> - **Xem giáo trình và học phí:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
+> - **Đọc chuyên sâu:** [Database Optimization (Dev Insider)](https://www.patreon.com/collection/2555584)
+> - **Xem giáo trình và học phí:** [Database Internals (Udemy)](https://dub.sh/database-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`engineering-cheatsheets/sql-antipatterns-sargable.md`](https://github.com/techcraft-official/engineering-cheatsheets/blob/main/cheatsheets/sql-antipatterns-sargable.md)

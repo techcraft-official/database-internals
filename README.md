@@ -13,6 +13,10 @@ Triết lý biên tập của **TechCraft**: `Truth > Virality` · `Understandin
 >
 > [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
+## Mẫu thực hành miễn phí · Free templates
+
+- [Kiểm tra khi thay đổi schema](./templates/database-migration.md) · [Database migration checklist](./templates/database-migration.en.md)
+
 ## Đường đi của một lệnh ghi (`INSERT` / `UPDATE`)
 
 ```mermaid
@@ -45,8 +49,8 @@ Mục tiêu cốt lõi của thiết kế này là biến lệnh ghi ngẫu nhi�
 
 > *6 chuyên đề trên là khung cơ chế lõi của PostgreSQL. Để đào sâu hơn vào bố cục page/tuple, HOT update, benchmark `EXPLAIN` và thực hành xử lý workload thật:*
 
-- **TechCraft Dev Insider (Patreon):** [Database Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303)
-- **Khóa học video trên Udemy:** [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Database Optimization](https://www.patreon.com/collection/2555584) · [Production Database Design (P1–P35)](https://www.patreon.com/collection/2489303)
+- **Khóa học video trên Udemy:** [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook)
 
 Giấy phép: [MIT](./LICENSE)
