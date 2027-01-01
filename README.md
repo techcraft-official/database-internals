@@ -2,6 +2,12 @@
 
 > Hiểu rõ cách dữ liệu thực sự nằm trên đĩa, đi qua bộ nhớ đệm, bị khóa bởi giao dịch đồng thời và được Query Planner lựa chọn thực thi — lấy PostgreSQL làm ví dụ minh họa chuẩn Production.
 
+**Ví dụ thực tế** · Truy vấn chỉ trả 4 dòng nhưng đọc hàng nghìn trang dữ liệu. Xem `EXPLAIN (ANALYZE, BUFFERS)` trên bản thử nghiệm để đối chiếu số dòng trả về với số block đã đọc.
+
+**Example** · A query returns four rows after scanning thousands of pages. On a test database, compare row counts and block reads with `EXPLAIN (ANALYZE, BUFFERS)`.
+
+[Thử mô phỏng](https://techcraft-official.github.io/playgrounds/index-scan/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=database-internals) · [Try the simulation](https://techcraft-official.github.io/playgrounds/index-scan/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=database-internals)
+
 Triết lý biên tập của **TechCraft**: `Truth > Virality` · `Understanding > Memorization` · `Production > Theory`.
 
 ---
