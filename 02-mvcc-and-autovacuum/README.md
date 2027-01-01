@@ -34,6 +34,53 @@ flowchart LR
 
 ---
 
+## Thử bằng hai phiên · Two-session experiment
+
+Dùng cơ sở dữ liệu thử riêng, hai phiên kết nối cùng database. Bật autocommit ngoài các khối giao dịch. Không chạy trên production. / Use a disposable database with autocommit outside explicit transactions.
+
+**A** · Tạo bảng mới rồi giữ snapshot. / Create the test table and hold a snapshot.
+
+```sql
+CREATE TABLE tc_mvcc_demo AS SELECT generate_series(1, 1000000) AS id;
+BEGIN ISOLATION LEVEL REPEATABLE READ;
+SELECT count(*), pg_relation_size('tc_mvcc_demo') FROM tc_mvcc_demo;
+```
+
+**B** · Xóa và commit. / Delete half the rows and commit.
+
+```sql
+BEGIN;
+DELETE FROM tc_mvcc_demo WHERE id % 2 = 0;
+COMMIT;
+SELECT count(*), pg_relation_size('tc_mvcc_demo') FROM tc_mvcc_demo;
+```
+
+**A** · Đọc lại trước khi đóng giao dịch. / Recheck before releasing the snapshot.
+
+```sql
+SELECT count(*) FROM tc_mvcc_demo;
+COMMIT;
+```
+
+**B** · Chạy từng câu riêng. / Run each statement separately.
+
+```sql
+VACUUM (ANALYZE) tc_mvcc_demo;
+SELECT count(*), pg_relation_size('tc_mvcc_demo') FROM tc_mvcc_demo;
+INSERT INTO tc_mvcc_demo SELECT generate_series(2, 1000000, 2);
+SELECT count(*), pg_relation_size('tc_mvcc_demo') FROM tc_mvcc_demo;
+```
+
+A thấy 1.000.000 dòng trước COMMIT, B thấy 500.000 sau DELETE và 1.000.000 sau INSERT. So kích thước heap theo byte. VACUUM có thể cho phép tái sử dụng chỗ trống, kích thước tệp thực tế còn tùy bố trí trang.
+
+A still sees 1,000,000 rows before commit. B sees 500,000 after the delete and 1,000,000 after the insert. Compare heap bytes. Reuse depends on page layout.
+
+**Kết quả chạy thử trên PostgreSQL 17.5** · Với dữ liệu trên, kích thước heap là 36.249.600 byte ở cả bốn lần đo, kể cả khi ghi lại 500.000 dòng. Dùng số dòng và mức thay đổi kích thước để đối chiếu, vì số byte có thể khác trên máy của bạn.
+
+**PostgreSQL 17.5 sample run** · The heap stayed at 36,249,600 bytes across all four measurements, including after reinsertion. Compare counts and size changes rather than expecting identical byte totals.
+
+[Thử trên mobile](https://techcraft-official.github.io/cases/postgresql-vacuum/vi/?utm_source=github) · [Try on mobile](https://techcraft-official.github.io/cases/postgresql-vacuum/en/?utm_source=github)
+
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên giúp nắm nhanh nguyên lý MVCC; bản đầy đủ phân tích sâu tuple visibility, HOT update, transaction ID wraparound và tinh chỉnh autovacuum trên workload lớn.
 > - **Đọc chuyên sâu:** [Database Internals (Dev Insider)](https://www.patreon.com/collection/2115129)
 > - **Xem giáo trình và học phí:** [Database Internals (Udemy)](https://dub.sh/database-udemy)

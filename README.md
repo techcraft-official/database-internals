@@ -8,7 +8,7 @@
 
 [MVCC & Autovacuum](./02-mvcc-and-autovacuum/README.md) · [PostgreSQL · VACUUM](https://www.postgresql.org/docs/current/routine-vacuuming.html)
 
-[Phân tích sự cố](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=database-internals#case-vacuum) · [Explore the case](https://techcraft-official.github.io/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=database-internals#case-vacuum)
+[Phân tích sự cố](https://techcraft-official.github.io/cases/postgresql-vacuum/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=database-internals) · [Explore the case](https://techcraft-official.github.io/cases/postgresql-vacuum/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=database-internals)
 
 [Mô phỏng · Index Scan](https://techcraft-official.github.io/playgrounds/index-scan/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=database-internals) · [Simulation · Index scan](https://techcraft-official.github.io/playgrounds/index-scan/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=database-internals)
 
@@ -54,6 +54,23 @@ Mục tiêu cốt lõi của thiết kế này là biến lệnh ghi ngẫu nhi�
 | **06** | [Zero-Downtime Migrations](./06-zero-downtime-migrations/README.md) | Chạy `ALTER TABLE` hoặc `CREATE INDEX` thế nào để không treo API? |
 
 ---
+
+## Tự kiểm chứng · Reproduce the result
+
+Replica · Sau khi đồng bộ, phiên bản đọc được chuyển từ 1 sang 2. Đây là bài riêng về bản sao, khác với snapshot MVCC.
+
+Replica · Observed version, 1 → 2 after replication. This is a separate exercise from MVCC.
+
+[Chạy 6 lab bằng Python](https://github.com/techcraft-official/production-incident-handbook/tree/main/production-failure-labs) · [Run the six labs](https://github.com/techcraft-official/production-incident-handbook/blob/main/production-failure-labs/README.en.md)
+
+Trong thư mục `production-failure-labs` · From the lab directory
+
+```sh
+python -X utf8 labs.py replica --lang vi
+python -X utf8 labs.py replica --lang en
+```
+
+Kết quả mô phỏng · Simulated results, not production benchmarks.
 
 ## Học tiếp · Further study
 
